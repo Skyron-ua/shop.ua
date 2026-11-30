@@ -197,6 +197,53 @@ const CONFIG = {
       ],
       "old_price": 3180
     },
+        {
+      "id": "Olimp",
+      "name": "Теплий флісовий костюм Olimp",
+      "sku": "BR A0092",
+      "features": [
+        "‼️ Фінальний розпродаж! Останні розміри зі знижкою -50%",
+        "🔥 Теплий та комфортний — ідеальний на холодну пору року❄️",
+        "☁️ Мʼякий преміальний фліс — приємний до тіла, не колеться",
+        "📐 Анатомічний крій — не сковує рухи, зручно цілий день",
+        "✔️ Ідеальна посадка — підбираємо розмір по зросту і вазі",
+        "📦 Відправка новою поштою накладеним платежем"
+      ],
+      "price": 1690,
+      "colors": [
+       {
+          "id": "blue",
+          "name": "Синій",
+          "hex": "#000080",
+          "images": [
+            "images/img.olimp/1.webp",
+            "images/img.olimp/2.webp",
+            "images/img.olimp/3.webp"
+          ]
+        },
+        {
+          "id": "grey",
+          "name": "Сірий",
+          "hex": "#bbbbbb",
+          "images": [
+            "images/img.olimp/4.webp",
+            "images/img.olimp/5.webp",
+            "images/img.olimp/6.webp"
+          ]
+        },
+        {
+         "id": "brown",
+          "name": "Коричневий",
+          "hex": "#654321",
+          "images": [
+            "images/img.olimp/7.webp",
+            "images/img.olimp/8.webp",
+            "images/img.olimp/9.webp"
+          ]
+        }
+      ],
+      "old_price": 3380
+    }, 
     {
       "id": "Fjord",
       "name": "Теплий флісовий костюм Fjord",
@@ -3701,6 +3748,7 @@ const CONFIG = {
       "plush",
       "sale",
       "Armour",
+      "Olimp",
       "Fjord",
       "polar",
       "Phantom",
@@ -3727,7 +3775,7 @@ const CONFIG = {
     "Спортивні костюми": ["TNF", "Patriot UA", "Basic Premium", "plashovka"],
     "Бомбери": ["Velvet Jet", "Hunter", "Forge", "Snake", "Praga"],
     "Жилетки": ["Matrix"],
-    "Теплі флісові костюми": ["plush", "sale", "Fjord", "polar", "Carbon", "bayer", "gudzik", "zefir", "chelsi", "polar-premium", "plush-kapyshon", "zmeyka", "oversize-premium"],
+    "Теплі флісові костюми": ["plush", "sale", "Olimp", "Fjord", "polar", "Carbon", "bayer", "gudzik", "zefir", "chelsi", "polar-premium", "plush-kapyshon", "zmeyka", "oversize-premium"],
     "Верхній одяг/куртки": ["Imperial", "Armour", "Softshell TNF", "Phantom", "Oskar", "Pulse", "Rayford", "Blade", "Monarch", "Winterwear", "Griffin", "Falcon", "Prestige", "Aero", "Air", "puhovik"],
     "Сорочки/брюки": ["Flow", "Dune", "Twilline", "Classic Style","Linen Cloud"],
     "Светри/Лонгсліви": ["Mono", "sweater"],
