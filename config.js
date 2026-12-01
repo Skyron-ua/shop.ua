@@ -34,7 +34,7 @@ const CONFIG = {
             "images/img.phantom/3.webp"
           ]
         },
-        {
+        /*{
           "id": "blue",
           "name": "Синій",
           "hex": "#000080",
@@ -44,7 +44,7 @@ const CONFIG = {
             "images/img.phantom/5.webp",
             "images/img.phantom/6.webp"
           ]
-        }
+        }*/
       ],
       "old_price": 3980
     },
@@ -131,6 +131,7 @@ const CONFIG = {
     {
       "id": "Armour",
       "name": "Зимовий пуховик Armour",
+      "sku": "BR A0143",
       "features": [
         "‼️ Фінальний розпродаж! Останні розміри зі знижкою -40%",
         "❄️ Тепла зимова куртка — надійний захист від холоду",
@@ -148,7 +149,6 @@ const CONFIG = {
           "id": "black",
           "name": "Чорний",
           "hex": "#111113ff",
-          "sku": "BR D0098",
           "images": [
             "images/img.armour/1.webp",
             "images/img.armour/3.webp",
@@ -438,6 +438,44 @@ const CONFIG = {
         }
       ],
       "old_price": 3320
+    },
+    {
+      "id": "Loft",
+      "name": "Зимовий пуховик Loft",
+      "sku": "BR D0047",
+      "features": [
+        "‼️ Фінальний розпродаж! Останні розміри зі знижкою -40%",
+        "❄️ Ідеальний для холодної осені та зими",
+        "☁️ Утеплювач — еко-пух, чудово зберігає тепло",
+        "🔥 Внутрішня підкладка на мікрофлісі для додаткового комфорту",
+        "🥶 Температурний режим — до -25°C",
+        "👜 Дві бокові кишені + внутрішня кишеня",
+        "👌 Знімний капюшон — практичність та зручність",
+        "💎 Комфорт, тепло та стильний вигляд",
+        "📦 Відправка Новою Поштою накладеним платежем"
+      ],
+      "price": 1990,
+      "colors": [
+        {
+          "id": "blue",
+          "name": "Синій",
+          "hex": "#000080",
+          "images": [
+            "images/img.loft/1.webp",
+            "images/img.loft/2.webp",
+            "images/img.loft/3.webp"
+          ]
+        },
+        {
+          "id": "grey",
+          "name": "Сірий",
+          "hex": "#bbbbbb",
+          "images": [
+            "images/img.loft/5.webp"
+          ]
+        }
+      ],
+      "old_price": 3290
     },
     {
       "id": "Softshell TNF",
@@ -3086,55 +3124,6 @@ const CONFIG = {
       "old_price": 2700
     },
     {
-      "id": "polar",
-      "name": "PolarFleece — тепллий флісовий костюм",
-      "description": "Плотний фліс, преміальний крій — підходить і для вулиці, і для дому.",
-      "features": [
-        "Плотний фліс — тепло до −10°C",
-        "Анатомічна посадка — розміри S–XXL",
-        "Швидка відправка Новою Поштою (1–3 дні)"
-      ],
-      "price": 1099,
-      "colors": [
-        {
-          "id": "black",
-          "name": "Чорний",
-          "hex": "#0b0b0b",
-          "images": [
-            "images/fleece/1.png",
-            "images/fleece/2.png"
-          ]
-        },
-        {
-          "id": "anthracite",
-          "name": "Антрацит",
-          "hex": "#616267",
-          "images": [
-            "images/fleece/10.png",
-            "images/fleece/11.png"
-          ]
-        },
-        {
-          "id": "beige",
-          "name": "Беж",
-          "hex": "#d6c7b1",
-          "images": [
-            "images/fleece/20.png",
-            "images/fleece/21.png"
-          ]
-        },
-        {
-          "id": "emerald",
-          "name": "Смарагд",
-          "hex": "#00a86b",
-          "images": [
-            "images/fleece/50.png"
-          ]
-        }
-      ],
-      "old_price": 1799
-    },
-    {
       "id": "bayer",
       "name": "Теплий зимовий костюм Nordic",
       "description": "Плотний фліс, преміальний крій — підходить і для вулиці, і для дому.",
@@ -3452,6 +3441,55 @@ const CONFIG = {
       ],
       "old_price": 1699
     },
+    /*s{
+      "id": "polar",
+      "name": "PolarFleece — тепллий флісовий костюм",
+      "description": "Плотний фліс, преміальний крій — підходить і для вулиці, і для дому.",
+      "features": [
+        "Плотний фліс — тепло до −10°C",
+        "Анатомічна посадка — розміри S–XXL",
+        "Швидка відправка Новою Поштою (1–3 дні)"
+      ],
+      "price": 1099,
+      "colors": [
+        {
+          "id": "black",
+          "name": "Чорний",
+          "hex": "#0b0b0b",
+          "images": [
+            "images/fleece/1.png",
+            "images/fleece/2.png"
+          ]
+        },
+        {
+          "id": "anthracite",
+          "name": "Антрацит",
+          "hex": "#616267",
+          "images": [
+            "images/fleece/10.png",
+            "images/fleece/11.png"
+          ]
+        },
+        {
+          "id": "beige",
+          "name": "Беж",
+          "hex": "#d6c7b1",
+          "images": [
+            "images/fleece/20.png",
+            "images/fleece/21.png"
+          ]
+        },
+        {
+          "id": "emerald",
+          "name": "Смарагд",
+          "hex": "#00a86b",
+          "images": [
+            "images/fleece/50.png"
+          ]
+        }
+      ],
+      "old_price": 1799
+    },
     {
       "id": "zmeyka",
       "name": "Зимовий костюм Vortex",
@@ -3497,7 +3535,7 @@ const CONFIG = {
         }
       ],
       "old_price": 1479
-    },
+        },*/
         {
       "id": "Оскар",
       "name": "Зимова куртка Оскар",
