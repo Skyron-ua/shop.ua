@@ -197,7 +197,63 @@ const CONFIG = {
       ],
       "old_price": 3180
     },
+    {
+      "id": "Teddy",
+      "name": "Зимова куртка TNF Oversize Teddy",
+      "features": [
+        "‼️ Фінальний розпродаж! Останні розміри зі знижкою -40%",
+        "❄️ Ідеальна для холодної осені та зими",
+        "☁️ Утеплювач — холлофайбер 250 г/м²",
+        "💧 Водовідштовхувальна плащівка — захист від вологи та негоди",
+        "🧸 М'який та приємний на дотик матеріал Teddy",
+        "🧥 Центральна блискавка з вітрозахисною планкою",
+        "👜 Дві бокові кишені на застібках + внутрішня кишеня",
+        "👌 Оверсайз-посадка для максимального комфорту",
+        "🔧 Рукава з регульованими манжетами на липучках",
+        "🎯 Шнурок-утяжка на поясі та капюшоні",
+        "✨ Знімний капюшон — практичність та зручність",
+        "📦 Відправка Новою Поштою накладеним платежем"
+      ],
+      "price": 2900,
+      "colors": [
         {
+          "id": "black",
+          "name": "Чорний",
+          "hex": "#111113ff",
+          "sku": "RA 2594 чор",
+          "images": [
+            "images/img.teddy/1.webp",
+            "images/img.teddy/2.webp",
+            "images/img.teddy/3.webp",
+            "images/img.teddy/4.webp",
+            "images/img.teddy/5.webp",
+            "images/img.teddy/6.webp",
+            "images/img.teddy/7.webp",
+            "images/img.teddy/8.webp",
+            "images/img.teddy/9.webp"
+          ]
+        },
+        {
+         "id": "brown",
+          "name": "Коричневий",
+          "hex": "#654321",
+          "sku": "RA 2594 кой",
+          "images": [
+            "images/img.teddy/10.webp",
+            "images/img.teddy/11.webp",
+            "images/img.teddy/12.webp",
+            "images/img.teddy/13.webp",
+            "images/img.teddy/14.webp",
+            "images/img.teddy/15.webp",
+            "images/img.teddy/16.webp",
+            "images/img.teddy/17.webp",
+            "images/img.teddy/18.webp"
+          ]
+        }
+      ],
+      "old_price": 4800
+    },
+    {
       "id": "Olimp",
       "name": "Теплий флісовий костюм Olimp",
       "sku": "BR A0092",
@@ -647,7 +703,7 @@ const CONFIG = {
       ],
       "old_price": 2980
     },
-    {
+    /*{
       "id": "Winterwear",
       "name": "Зимові куртки TNF/UA",
       "features": [
@@ -686,7 +742,7 @@ const CONFIG = {
         }
       ],
       "old_price": 4975
-    },
+    },*/
     {
       "id": "Prestige",
       "name": "Преміальна куртка Prestige",
@@ -3790,6 +3846,7 @@ const CONFIG = {
       "Fjord",
       "polar",
       "Phantom",
+      "Teddy",
       "Carbon",
       "Winterwear",
       "Oskar",
@@ -3814,7 +3871,7 @@ const CONFIG = {
     "Бомбери": ["Velvet Jet", "Hunter", "Forge", "Snake", "Praga"],
     "Жилетки": ["Matrix"],
     "Теплі флісові костюми": ["plush", "sale", "Olimp", "Fjord", "polar", "Carbon", "bayer", "gudzik", "zefir", "chelsi", "polar-premium", "plush-kapyshon", "zmeyka", "oversize-premium"],
-    "Верхній одяг/куртки": ["Imperial", "Armour", "Softshell TNF", "Phantom", "Oskar", "Pulse", "Rayford", "Blade", "Monarch", "Winterwear", "Griffin", "Falcon", "Prestige", "Aero", "Air", "puhovik"],
+    "Верхній одяг/куртки": ["Imperial", "Armour", "Softshell TNF", "Phantom", "Teddy", "Oskar", "Pulse", "Rayford", "Blade", "Monarch", "Winterwear", "Griffin", "Falcon", "Prestige", "Aero", "Air", "puhovik"],
     "Сорочки/брюки": ["Flow", "Dune", "Twilline", "Classic Style","Linen Cloud"],
     "Светри/Лонгсліви": ["Mono", "sweater"],
     "Джинси": ["Jeans"],
