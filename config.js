@@ -254,6 +254,36 @@ const CONFIG = {
       "old_price": 4800
     },
     {
+      "id": "PuhTNF",
+      "name": "Зимовий пуховик TNF",
+      "sku": "BR A0137",
+      "features": [
+        "‼️ Фінальний розпродаж! Останні розміри зі знижкою -40%",
+        "❄️ Тепла зимова куртка — надійний захист від холоду",
+        "☁️ Сучасний утеплювач біопух — чудово зберігає тепло, легкий, м'який та комфортний",
+        "🍂 Ідеальний вибір для холодної осені та морозної зими",
+        "💧 Міцний верхній матеріал із водовідштовхувальною обробкою",
+        "💎 Якісний матеріал та преміальна фурнітура",
+        "👌 Комфортна посадка, стильний дизайн та свобода рухів",
+        "📏 Розміри S–XXL — повномірка",
+        "📦 Відправка новою поштою накладеним платежем"
+      ],
+      "price": 2690,
+      "colors": [
+        {
+          "id": "black",
+          "name": "Чорний",
+          "hex": "#111113ff",
+          "images": [
+            "images/img.puhovikTNF/1.webp",
+            "images/img.puhovikTNF/3.webp",
+            "images/img.puhovikTNF/2.webp"
+          ]
+        }
+      ],
+      "old_price": 4480
+    },
+    {
       "id": "Olimp",
       "name": "Теплий флісовий костюм Olimp",
       "sku": "BR A0092",
@@ -3843,6 +3873,7 @@ const CONFIG = {
       "sale",
       "Armour",
       "Olimp",
+      "PuhTNF",
       "Fjord",
       "polar",
       "Phantom",
@@ -3871,7 +3902,7 @@ const CONFIG = {
     "Бомбери": ["Velvet Jet", "Hunter", "Forge", "Snake", "Praga"],
     "Жилетки": ["Matrix"],
     "Теплі флісові костюми": ["plush", "sale", "Olimp", "Fjord", "polar", "Carbon", "bayer", "gudzik", "zefir", "chelsi", "polar-premium", "plush-kapyshon", "zmeyka", "oversize-premium"],
-    "Верхній одяг/куртки": ["Imperial", "Armour", "Softshell TNF", "Phantom", "Teddy", "Oskar", "Pulse", "Rayford", "Blade", "Monarch", "Winterwear", "Griffin", "Falcon", "Prestige", "Aero", "Air", "puhovik"],
+    "Верхній одяг/куртки": ["Imperial", "Armour", "Softshell TNF", "Phantom", "Teddy", "PuhTNF", "Oskar", "Pulse", "Rayford", "Blade", "Monarch", "Winterwear", "Griffin", "Falcon", "Prestige", "Aero", "Air", "puhovik"],
     "Сорочки/брюки": ["Flow", "Dune", "Twilline", "Classic Style","Linen Cloud"],
     "Светри/Лонгсліви": ["Mono", "sweater"],
     "Джинси": ["Jeans"],
