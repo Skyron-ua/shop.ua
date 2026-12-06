@@ -440,14 +440,14 @@ const CONFIG = {
       ],
       "price": 1690,
       "colors": [
-       {
-          "id": "graphite",
-          "name": "Графіт",
-          "hex": "#616267",
+        {
+          "id": "grey",
+          "name": "Сірий",
+          "hex": "#bbbbbb",
           "images": [
-            "images/img.carbone/1.webp",
-            "images/img.carbone/2.webp",
-            "images/img.carbone/3.webp"
+            "images/img.carbone/7.webp",
+            "images/img.carbone/8.webp",
+            "images/img.carbone/9.webp"
           ]
         },
         {
@@ -461,15 +461,15 @@ const CONFIG = {
           ]
         },
         {
-          "id": "grey",
-          "name": "Сірий",
-          "hex": "#bbbbbb",
-          "images": [
-            "images/img.carbone/7.webp",
-            "images/img.carbone/8.webp",
-            "images/img.carbone/9.webp"
-          ]
-        },
+           "id": "graphite",
+           "name": "Графіт",
+           "hex": "#616267",
+           "images": [
+             "images/img.carbone/1.webp",
+             "images/img.carbone/2.webp",
+             "images/img.carbone/3.webp"
+           ]
+         },
         {
           "id": "khaki",
           "name": "Хакі",
@@ -3687,13 +3687,13 @@ const CONFIG = {
       "price": 1690,
       "colors": [
         {
-          "id": "graphite",
-          "name": "Графіт",
-          "hex": "#616267",
+          "id": "grey",
+          "name": "Сірий",
+          "hex": "#bbbbbb",
           "images": [
-            "images/img.carbone/1.webp",
-            "images/img.carbone/2.webp",
-            "images/img.carbone/3.webp"
+            "images/img.carbone/7.webp",
+            "images/img.carbone/8.webp",
+            "images/img.carbone/9.webp"
           ]
         },
         {
@@ -3707,13 +3707,13 @@ const CONFIG = {
           ]
         },
         {
-          "id": "grey",
-          "name": "Сірий",
-          "hex": "#bbbbbb",
+          "id": "graphite",
+          "name": "Графіт",
+          "hex": "#616267",
           "images": [
-            "images/img.carbone/7.webp",
-            "images/img.carbone/8.webp",
-            "images/img.carbone/9.webp"
+            "images/img.carbone/1.webp",
+            "images/img.carbone/2.webp",
+            "images/img.carbone/3.webp"
           ]
         },
         {
