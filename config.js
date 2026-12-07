@@ -441,16 +441,6 @@ const CONFIG = {
       "price": 1690,
       "colors": [
         {
-          "id": "grey",
-          "name": "Сірий",
-          "hex": "#bbbbbb",
-          "images": [
-            "images/img.carbone/7.webp",
-            "images/img.carbone/8.webp",
-            "images/img.carbone/9.webp"
-          ]
-        },
-        {
           "id": "black",
           "name": "Чорний",
           "hex": "#111113ff",
@@ -461,6 +451,16 @@ const CONFIG = {
           ]
         },
         {
+          "id": "grey",
+          "name": "Сірий",
+          "hex": "#bbbbbb",
+          "images": [
+            "images/img.carbone/7.webp",
+            "images/img.carbone/8.webp",
+            "images/img.carbone/9.webp"
+          ]
+        },
+       /* {
            "id": "graphite",
            "name": "Графіт",
            "hex": "#616267",
@@ -469,7 +469,7 @@ const CONFIG = {
              "images/img.carbone/2.webp",
              "images/img.carbone/3.webp"
            ]
-         },
+         },*/
         {
           "id": "khaki",
           "name": "Хакі",
@@ -3527,7 +3527,7 @@ const CONFIG = {
       ],
       "old_price": 1699
     },
-    /*s{
+    /*{
       "id": "polar",
       "name": "PolarFleece — тепллий флісовий костюм",
       "description": "Плотний фліс, преміальний крій — підходить і для вулиці, і для дому.",
@@ -3687,16 +3687,6 @@ const CONFIG = {
       "price": 1690,
       "colors": [
         {
-          "id": "grey",
-          "name": "Сірий",
-          "hex": "#bbbbbb",
-          "images": [
-            "images/img.carbone/7.webp",
-            "images/img.carbone/8.webp",
-            "images/img.carbone/9.webp"
-          ]
-        },
-        {
           "id": "black",
           "name": "Чорний",
           "hex": "#111113ff",
@@ -3707,6 +3697,16 @@ const CONFIG = {
           ]
         },
         {
+          "id": "grey",
+          "name": "Сірий",
+          "hex": "#bbbbbb",
+          "images": [
+            "images/img.carbone/7.webp",
+            "images/img.carbone/8.webp",
+            "images/img.carbone/9.webp"
+          ]
+        },
+        /*s{
           "id": "graphite",
           "name": "Графіт",
           "hex": "#616267",
@@ -3715,7 +3715,7 @@ const CONFIG = {
             "images/img.carbone/2.webp",
             "images/img.carbone/3.webp"
           ]
-        },
+        },*/
         {
           "id": "khaki",
           "name": "Хакі",
