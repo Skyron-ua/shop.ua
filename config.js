@@ -173,17 +173,6 @@ const CONFIG = {
       "price": 1590,
       "colors": [
         {
-          "id": "graphite",
-          "name": "Графіт",
-          "hex": "#616267",
-          "images": [
-            "images/img.north/gr1.webp",
-            "images/img.north/gr2.webp",
-            "images/img.north/gr3.webp",
-            "images/img.north/gr4.webp"
-          ]
-        },
-        {
           "id": "black",
           "name": "Чорний",
           "hex": "#111113ff",
@@ -192,6 +181,17 @@ const CONFIG = {
             "images/img.north/ch2.webp",
             "images/img.north/ch3.webp",
             "images/img.north/ch4.webp"
+          ]
+        },
+        {
+          "id": "graphite",
+          "name": "Графіт",
+          "hex": "#616267",
+          "images": [
+            "images/img.north/gr1.webp",
+            "images/img.north/gr2.webp",
+            "images/img.north/gr3.webp",
+            "images/img.north/gr4.webp"
           ]
         }
       ],
