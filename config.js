@@ -198,6 +198,44 @@ const CONFIG = {
       "old_price": 3180
     },
     {
+      "id": "Montana",
+      "name": "Зимова дублянка Montana",
+      "sku": "RA 2591",
+      "features": [
+        "‼️ Розпродаж останніх розмірів",
+        "❄️ Стильна зимова дублянка — чудовий вибір для холодної погоди",
+        "🔥 М'яке та приємне на дотик хутро — тепло і комфорт у холодні дні",
+        "😎 Класичний дизайн — дорогий та статусний вигляд",
+        "💎 Якісні матеріали та фурнітура — увага до кожної деталі",
+        "🧥 Дві зручні бокові кишені",
+        "📱 Дві внутрішні кишені для особистих речей",
+        "👌 Пояс на резинці — комфортна посадка",
+        "🔒 Комір із ремінцем — додатковий захист від вітру",
+        "✔️ Щільна та якісна екошкіра — стійка до зношування, не тріскається та зберігає охайний вигляд",
+        "📦 Відправка новою поштою накладеним платежем"
+      ],
+      "price": 2790,
+      "colors": [
+        {
+          "id": "black",
+          "name": "Чорний",
+          "hex": "#111113ff",
+          "images": [
+            "images/img.montana/1.webp",
+            "images/img.montana/2.webp",
+            "images/img.montana/3.webp",
+            "images/img.montana/4.webp",
+            "images/img.montana/5.webp",
+            "images/img.montana/6.webp",
+            "images/img.montana/7.webp",
+            "images/img.montana/8.webp",
+            "images/img.montana/9.webp"
+          ]
+        }
+      ],
+      "old_price": 5600
+     },
+    {
       "id": "Teddy",
       "name": "Зимова куртка TNF Oversize Teddy",
       "features": [
@@ -254,6 +292,43 @@ const CONFIG = {
       "old_price": 4800
     },
     {
+      "id": "Frost",
+      "name": "Зимова дублянка Frost",
+      "sku": "RA 2588",
+      "features": [
+        "‼️ Розпродаж останніх розмірів",
+        "❄️ Стильна зимова дублянка — чудовий вибір для холодної погоди",
+        "🔥 М'яке та приємне на дотик хутро — тепло і комфорт у холодні дні",
+        "😎 Класичний дизайн — дорогий та статусний вигляд",
+        "💎 Якісні матеріали та фурнітура — увага до кожної деталі",
+        "🧥 Дві зручні бокові кишені",
+        "📱 Дві внутрішні кишені для особистих речей",
+        "🔒 Комір із ремінцем — додатковий захист від вітру",
+        "✔️ Щільна та якісна екошкіра — стійка до зношування, не тріскається та зберігає охайний вигляд",
+        "📦 Відправка новою поштою накладеним платежем"
+      ],
+      "price": 2890,
+      "colors": [
+        {
+          "id": "black",
+          "name": "Чорний",
+          "hex": "#111113ff",
+          "images": [
+            "images/img.frost/1.webp",
+            "images/img.frost/2.webp",
+            "images/img.frost/3.webp",
+            "images/img.frost/4.webp",
+            "images/img.frost/5.webp",
+            "images/img.frost/6.webp",
+            "images/img.frost/7.webp",
+            "images/img.frost/8.webp",
+            "images/img.frost/9.webp"
+          ]
+        }
+      ],
+      "old_price": 5800
+     },
+    {
       "id": "PuhTNF",
       "name": "Зимовий пуховик TNF",
       "sku": "BR A0137",
@@ -283,6 +358,45 @@ const CONFIG = {
       ],
       "old_price": 4480
     },
+    {
+      "id": "Atlas",
+      "name": "Зимова куртка Atlas",
+      "sku": "RA 2497",
+      "features": [
+        "‼️ Розпродаж останніх розмірів",
+        "🔥 Преміальна фактура — щільна, м’яка та приємна на дотик",
+        "❄️ М'яке та приємне на дотик хутро — тепло і комфорт у холодні дні",
+        "😎 Класичний дизайн — дорогий та статусний вигляд",
+        "💎 Якісні матеріали та фурнітура — увага до кожної деталі",
+        "🧥 Дві нагрудні кишені — стильна та практична деталь",
+        "🔒 Дві бокові кишені на застібках для зручного зберігання речей",
+        "📱 Внутрішня кишеня для особистих речей",
+        "👌 Рукави додатково утеплені синтепоном",
+        "✔️ Манжети рукавів на кнопках — зручна фіксація",
+        "💎 Якісна щільна екошкіра — стійка до зношування та зберігає охайний вигляд",
+        "📦 Відправка новою поштою накладеним платежем"
+      ],
+      "price": 2890,
+      "colors": [
+        {
+          "id": "black",
+          "name": "Чорний",
+          "hex": "#111113ff",
+          "images": [
+            "images/img.atlas/1.webp",
+            "images/img.atlas/2.webp",
+            "images/img.atlas/3.webp",
+            "images/img.atlas/4.webp",
+            "images/img.atlas/5.webp",
+            "images/img.atlas/6.webp",
+            "images/img.atlas/7.webp",
+            "images/img.atlas/8.webp",
+            "images/img.atlas/9.webp"
+          ]
+        }
+      ],
+      "old_price": 5800
+     },
     {
       "id": "Olimp",
       "name": "Теплий флісовий костюм Olimp",
@@ -3872,12 +3986,15 @@ const CONFIG = {
       "plush",
       "sale",
       "Armour",
+      "Montana",
       "Olimp",
       "PuhTNF",
+      "Frost",
       "Fjord",
       "polar",
       "Phantom",
       "Teddy",
+      "Atlas",
       "Carbon",
       "Winterwear",
       "Oskar",
@@ -3902,7 +4019,7 @@ const CONFIG = {
     "Бомбери": ["Velvet Jet", "Hunter", "Forge", "Snake", "Praga"],
     "Жилетки": ["Matrix"],
     "Теплі флісові костюми": ["plush", "sale", "Olimp", "Fjord", "polar", "Carbon", "bayer", "gudzik", "zefir", "chelsi", "polar-premium", "plush-kapyshon", "zmeyka", "oversize-premium"],
-    "Верхній одяг/куртки": ["Imperial", "Armour", "Softshell TNF", "Phantom", "Teddy", "PuhTNF", "Oskar", "Pulse", "Rayford", "Blade", "Monarch", "Winterwear", "Griffin", "Falcon", "Prestige", "Aero", "Air", "puhovik"],
+    "Верхній одяг/куртки": ["Imperial", "Armour", "Montana", "Softshell TNF", "Phantom", "Teddy", "Frost", "PuhTNF", "Oskar", "Pulse","Atlas", "Rayford", "Blade", "Monarch", "Winterwear", "Griffin", "Falcon", "Prestige", "Aero", "Air", "puhovik"],
     "Сорочки/брюки": ["Flow", "Dune", "Twilline", "Classic Style","Linen Cloud"],
     "Светри/Лонгсліви": ["Mono", "sweater"],
     "Джинси": ["Jeans"],
