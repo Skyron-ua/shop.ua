@@ -184,6 +184,26 @@ const CONFIG = {
           ]
         },
         {
+          "id": "grey",
+          "name": "Сірий",
+          "hex": "#bbbbbb",
+          "images": [
+            "images/img.north/7.webp",
+            "images/img.north/8.webp",
+            "images/img.north/9.webp"
+          ]
+        },
+        {
+          "id": "blue",
+          "name": "Синій",
+          "hex": "#000080",
+          "images": [
+            "images/img.north/10.webp",
+            "images/img.north/11.webp",
+            "images/img.north/12.webp"
+          ]
+        }
+        /*{
           "id": "graphite",
           "name": "Графіт",
           "hex": "#616267",
@@ -193,7 +213,7 @@ const CONFIG = {
             "images/img.north/gr3.webp",
             "images/img.north/gr4.webp"
           ]
-        }
+        }*/
       ],
       "old_price": 3180
     },
