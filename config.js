@@ -1060,18 +1060,36 @@ const CONFIG = {
       ],
       "old_price": 2750
     },
-        {
+    {
       "id": "puhovik",
       "name": "Зимовий пуховик Puff",
       "sku": "BR D0043",
       "description": "Теплий, легкий та універсальний.",
       "features": [
-        "Якісний матеріал перевірений часом",
-        "Анатомічна посадка — розміри S–XXL",
-        "Швидка відправка Новою Поштою (1–3 дні)"
+        "‼️ Фінальний розпродаж! Останні розміри зі знижкою -40%",
+        "🍂 Ідеальний для осені та зими",
+        "☁️ Легкий і теплий наповнювач — пух",
+        "💧 Водовідштовхувальний верх — захищає від вологи",
+        "💎 Якісний матеріал та преміальна фурнітура",
+        "👌 Комфортна посадка та стильний вигляд",
+        "📏 Розміри S–XXL — повномірка",
+        "📦 Відправка новою поштою накладеним платежем"
       ],
       "price": 2090,
       "colors": [
+        {
+          "id": "black",
+          "name": "Чорний",
+          "hex": "#111113ff",
+          "images": [
+            "images/img.puhovik/1.png",
+            "images/img.puhovik/3.png",
+            "images/img.puhovik/4.png",
+            "images/img.puhovik/2.png",
+            "images/img.puhovik/5.png",
+            "images/img.puhovik/6.png"
+          ]
+        },
         {
           "id": "graphite",
           "name": "Графіт",
@@ -1087,19 +1105,6 @@ const CONFIG = {
             "images/img.puhovik/15.png",
             "images/img.puhovik/10.png",
             "images/img.puhovik/13.png"
-          ]
-        },
-        {
-          "id": "black",
-          "name": "Чорний",
-          "hex": "#111113ff",
-          "images": [
-            "images/img.puhovik/1.png",
-            "images/img.puhovik/3.png",
-            "images/img.puhovik/4.png",
-            "images/img.puhovik/2.png",
-            "images/img.puhovik/5.png",
-            "images/img.puhovik/6.png"
           ]
         },
         {
@@ -1134,7 +1139,7 @@ const CONFIG = {
           ]
         }
       ],
-      "old_price": 3900
+      "old_price": 3480
     },
     {
       "id": "Mono",
