@@ -34,7 +34,7 @@ const CONFIG = {
             "images/img.phantom/3.webp"
           ]
         },
-        /*{
+        {
           "id": "blue",
           "name": "Синій",
           "hex": "#000080",
@@ -44,7 +44,7 @@ const CONFIG = {
             "images/img.phantom/5.webp",
             "images/img.phantom/6.webp"
           ]
-        }*/
+        }
       ],
       "old_price": 3980
     },
