@@ -363,7 +363,7 @@ const CONFIG = {
         "📏 Розміри S–XXL — повномірка",
         "📦 Відправка новою поштою накладеним платежем"
       ],
-      "price": 2690,
+      "price": 2390,
       "colors": [
         {
           "id": "black",
@@ -376,7 +376,7 @@ const CONFIG = {
           ]
         }
       ],
-      "old_price": 4480
+      "old_price": 4000
     },
     {
       "id": "Atlas",
