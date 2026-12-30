@@ -384,8 +384,8 @@ function buildCatalog(products, grid, isFeatured = false) {
     const firstColor = p.colors[0] || { name: "Стандарт", images: ["images/placeholder.jpg"] };
     const card = document.createElement("div");
     card.className = "card";
-    card.innerHTML = `
-<img src="${firstColor.images[0]}" alt="${p.name}">
+card.innerHTML = `
+<img src="${firstColor.images[0]}" alt="${p.name}" loading="lazy" decoding="async">
 <div class="meta">
 <div class="name">${p.name}</div>
 <div class="price">
@@ -460,10 +460,21 @@ if (featuresList) {
   /* =========================
     Ховаємо зріст / вагу для шапок
   ========================= */
-  const noSizeProducts = ["balaklava", "shapka-baf"];
-  if (noSizeProducts.includes(productId)) {
-    const formRow = document.querySelector(".form-row");
-    if (formRow) formRow.style.display = "none";
+  const noSizeProducts = ["balaklava", "shapka-baf", "shapka", "beanie", "hat"];
+  const isNoSize = noSizeProducts.includes(productId);
+
+  if (isNoSize) {
+    // Скрываем поля роста и веса
+    const sizeFormRow = document.querySelector(".size-form-row");
+    if (sizeFormRow) sizeFormRow.style.display = "none";
+
+    // Скрываем заголовок "Оберіть свій розмір:"
+    const sizeTitle = document.querySelector(".order-box-main h3");
+    if (sizeTitle) sizeTitle.style.display = "none";
+
+    // Убираем ограничения на всякий случай
+    document.getElementById("product-height")?.removeAttribute("required");
+    document.getElementById("product-weight")?.removeAttribute("required");
   }
   /* =========================
     Selling block + таблиця
@@ -698,8 +709,8 @@ if (product && CONFIG.CLIENT_PHOTOS && product.id in CONFIG.CLIENT_PHOTOS) {
           transition: transform 0.2s, box-shadow 0.2s;
         `;
 
-        card.innerHTML = `
-          <img src="${firstColor.images[0]}" alt="${p.name}" style="width:100%; aspect-ratio: 3/4; object-fit: cover; display:block;">
+                card.innerHTML = `
+          <img src="${firstColor.images[0]}" alt="${p.name}" loading="lazy" decoding="async" style="width:100%; aspect-ratio: 3/4; object-fit: cover; display:block;">
           <div style="padding: 12px 14px;">
             <div style="font-size: 14px; font-weight: 500; margin-bottom: 5px; line-height: 1.3; min-height: 36px;">${p.name}</div>
             <div style="font-size: 15px; font-weight: 600; color: #e63939;">
@@ -1038,13 +1049,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
    // Кнопка "КУПИТИ ЗАРАЗ" — відразу в кошик + перехід на cart.html
   reserveBtn.addEventListener("click", () => {
-      const h = parseInt(heightInput?.value?.trim() || "0", 10);
-      const w = parseInt(weightInput?.value?.trim() || "0", 10);
+      const params = new URLSearchParams(window.location.search);
+      const productId = params.get("id");
+      const noSizeProducts = ["balaklava", "shapka-baf", "shapka", "beanie", "hat"];
+      const isNoSize = noSizeProducts.includes(productId);
 
-      if (isNaN(h) || isNaN(w) || h < 168 || h > 200 || w < 57 || w > 130) {
-          alert("На жаль, модель розрахована на зріст (168–200 см) та вагу (57–130 кг)");
-          document.getElementById("product-size-selection")?.scrollIntoView({ behavior: "smooth", block: "center" });
-          return;
+      if (!isNoSize) {
+          const h = parseInt(heightInput?.value?.trim() || "0", 10);
+          const w = parseInt(weightInput?.value?.trim() || "0", 10);
+
+          if (isNaN(h) || isNaN(w) || h < 168 || h > 200 || w < 57 || w > 130) {
+              alert("На жаль, модель розрахована на зріст (168–200 см) та вагу (57–130 кг)");
+              document.getElementById("product-size-selection")?.scrollIntoView({ behavior: "smooth", block: "center" });
+              return;
+          }
       }
 
       // Додаємо товар в кошик
@@ -2062,7 +2080,3 @@ document.addEventListener("DOMContentLoaded", () => {
     if (el) el.style.display = "none";
   });
 });
-
-
-
-
